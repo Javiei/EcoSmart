@@ -146,7 +146,8 @@ class _ReportScreenState extends State<ReportScreen> {
                 child: ListView.separated(
                   padding: const EdgeInsets.all(16),
                   itemCount: bins.length,
-                  separatorBuilder: (_, __) => const SizedBox(height: 12),
+                  separatorBuilder: (context, index) =>
+                      const SizedBox(height: 12),
                   itemBuilder: (context, index) {
                     final bin = bins[index];
                     final isSelected = index == _selectedBinIndex;
@@ -174,7 +175,7 @@ class _ReportScreenState extends State<ReportScreen> {
                             Container(
                               padding: const EdgeInsets.all(10),
                               decoration: BoxDecoration(
-                                color: color.withOpacity(0.2),
+                                color: color.withAlpha(51),
                                 shape: BoxShape.circle,
                               ),
                               child: Icon(LucideIcons.trash2, color: color),

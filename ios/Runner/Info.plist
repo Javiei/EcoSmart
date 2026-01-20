@@ -45,5 +45,7 @@
 	<true/>
 	<key>UIApplicationSupportsIndirectInputEvents</key>
 	<true/>
+	<key>MBXAccessToken</key>
+	<string>pk.eyJ1IjoiamFzaDE4MDkiLCJhIjoiY21rbXA2dWF4MGk4ZDNqb2k5Mzk5ZGFjcCJ9.RhHlvtAkWKvrd9nN4yddGg</string>
 </dict>
 </plist>
