@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1022891542075",
+    "project_id": "eco-smart-f68a6",
+    "storage_bucket": "eco-smart-f68a6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1022891542075:android:ad7b307c6e6f1232013e1e",
+        "android_client_info": {
+          "package_name": "com.example.ecosmart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB5W4V7CYsN82d-QEA7ulevYxdNbbPrwuU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
